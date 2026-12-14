@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F4F7FC">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Student Dashboard"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#173B70"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome, Student"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#173B70"/>
+
+    <TextView
+        android:id="@+id/tvStudentId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Student ID:"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Payment Summary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#173B70"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="15dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalFee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Fee: Rp 0"
+        android:textSize="17sp"
+        android:padding="12dp"
+        android:background="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvPaid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Paid: Rp 0"
+        android:textSize="17sp"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:background="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvOutstanding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Outstanding: Rp 0"
+        android:textSize="17sp"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:background="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnAddPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ADD PAYMENT"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnBreakdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PAYMENT BREAKDOWN"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LOGOUT"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

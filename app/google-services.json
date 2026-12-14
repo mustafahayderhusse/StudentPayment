@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059222521051",
+    "project_id": "studentpayment-as",
+    "storage_bucket": "studentpayment-as.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059222521051:android:e10b8ff46ffaade3b9b8fe",
+        "android_client_info": {
+          "package_name": "com.example.studentpayment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5cpqa-sxBaJyKn3s4eLEyE7W08qtc9wI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
